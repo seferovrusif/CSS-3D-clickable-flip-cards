@@ -39,6 +39,7 @@ body {
   transform: rotateY(180deg);
 }
 
+/* FRONT & BACK */
 .front,
 .back {
   position: absolute;
